@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-maroon: #855858;
+  --color-yellow: #d1b875;
+  --color-beige: #f2ebd9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-beige);
+}
+
+@media (min-width: 768px) {
+  body, button, a, input, select, textarea {
+    cursor: none !important;
+  }
+}
+
+.flame-particle {
+  position: absolute;
+  pointer-events: none;
+  background: radial-gradient(circle, #ff9d00 0%, #ff3c00 60%, transparent 100%);
+  border-radius: 50%;
+  mix-blend-mode: multiply;
+  z-index: 9999;
+  animation: flame-rise 0.8s ease-out forwards;
+}
+
+@keyframes flame-rise {
+  0% {
+    transform: translate(-50%, -50%) scale(0.5);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(2);
+    opacity: 0;
+  }
+}
+

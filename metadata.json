@@ -1,0 +1,6 @@
+{
+  "name": "Redspace Interiors - Lead Generation",
+  "description": "A high-conversion landing page structured for interior design lead generation with forms and automated quote generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
